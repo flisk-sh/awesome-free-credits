@@ -19,6 +19,7 @@ export const KIND = {
   icon: 'business',
   care: 'A program is run by its provider, not by us. A listing is not an endorsement either way.',
   nameLength: 60,
+  logos: true,
   // The AI a program gives credits for, and the company that runs it.
   selects: [
     { id: 'ai', label: 'Credits for', of: (e) => e.ai ?? [] },
