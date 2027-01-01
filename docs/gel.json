@@ -59,6 +59,12 @@
     "unread-page": "report",
     "security-txt-expiry": "report"
   },
+  "finished": {
+    "what": "Opened a program's page to apply",
+    "event": [
+      "open_entry"
+    ]
+  },
   "status": "experimental",
   "owner": "@odykyi",
   "repo_health": {
