@@ -29,6 +29,7 @@ h1 { margin: 6px 0 10px; font-size: clamp(30px, 3.6vw, 44px); font-weight: 450; 
 .sub { margin: 0; max-width: 680px; color: var(--soft); font-size: 18px; line-height: 1.5; }
 .lbl { margin: 0; color: var(--faint); font: 400 11px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .srch { margin-top: 14px; }
+.srch input:focus-visible { outline-offset: -2px; }
 .srch input { width: 100%; max-width: 620px; padding: 14px; color: var(--fg); background: var(--field); border: 1px solid var(--edge); border-radius: 10px; font: 16px var(--sans); }
 
 .pill { display: inline-block; padding: 4px 11px; border: 1px solid var(--edge); border-radius: 99px; background: none; color: var(--soft); font: 400 12px/1.5 var(--sans); white-space: nowrap; }
@@ -51,7 +52,8 @@ a.pill.go:hover { background: var(--soft); color: var(--bg); }
 .fbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: 16px; }
 .fbar .pill { padding: 7px 13px; font-size: 13px; }
 .fbar .pills { margin-left: auto; }
-select.pill { background: var(--field); cursor: pointer; }
+select.pill { appearance: auto; background: var(--field); color: var(--fg); font: inherit; font-size: 13px; border: 1px solid var(--edge); border-radius: 999px; padding: 7px 12px; cursor: pointer; max-width: 100%; }
+select.pill option { background: var(--box); color: var(--fg); }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 32px; border-block: 1px solid var(--line); }
 .stats > div { padding: 10px 0 10px 16px; border-left: 1px solid var(--line); }

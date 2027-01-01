@@ -64,7 +64,7 @@ Anthropic · Claude · Checked 1 Jan 2027
 
 Up to $5,000 in credits for AIgateway's multi-model API, credited to your AIgateway balance on approval.
 
-AIgateway · Checked 7 Dec 2026
+AIgateway · Closed · Checked 7 Dec 2026
 
 
 
@@ -581,7 +581,7 @@ Moonshot AI · Kimi · Checked 7 Dec 2026
 
 Up to $5k in credits.
 
-Lamatic AI · Checked 7 Dec 2026
+Lamatic AI · Closed · Checked 7 Dec 2026
 
 
 
