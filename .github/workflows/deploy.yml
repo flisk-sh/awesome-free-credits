@@ -17,7 +17,7 @@ jobs:
       url: https://credits.flisk.si
       checks: |
         /robots.txt 200 Sitemap
-        /llms.txt 200 Anthropic
+        /llms.txt 200 Awesome Free Credits
         /credits.json 200 anthropic
       database: false
       test: node --test
