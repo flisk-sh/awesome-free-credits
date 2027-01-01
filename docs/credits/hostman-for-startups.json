@@ -1,0 +1,12 @@
+{
+  "name": "Hostman for Startups",
+  "text": "Up to $10,000 in cloud credits.",
+  "site": "https://hostman.com/for-startups",
+  "group": "Cloud",
+  "provider": "Hostman",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

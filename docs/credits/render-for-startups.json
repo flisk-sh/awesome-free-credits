@@ -1,0 +1,12 @@
+{
+  "name": "Render for Startups",
+  "text": "Render credits by tier, from $500 up to $100K for AI startups, valid one year.",
+  "site": "https://render.com/startups",
+  "group": "Cloud",
+  "provider": "Render",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

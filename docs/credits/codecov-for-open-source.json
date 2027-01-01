@@ -1,0 +1,12 @@
+{
+  "name": "Codecov for Open Source",
+  "text": "Free code coverage reports and pull request comments for open-source projects.",
+  "site": "https://about.codecov.io/for/open-source/",
+  "group": "Open source",
+  "provider": "Codecov",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

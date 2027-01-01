@@ -1,0 +1,12 @@
+{
+  "name": "Definite for Startups",
+  "text": "$25,000 in Definite credits, 12 months of the Platform free.",
+  "site": "https://definite.app/startups",
+  "group": "Cloud",
+  "provider": "Definite",
+  "amount": 25000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

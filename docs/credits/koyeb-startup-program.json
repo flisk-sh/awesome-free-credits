@@ -1,0 +1,12 @@
+{
+  "name": "Koyeb Startup Program",
+  "text": "Up to $30k of free compute credits, usable on Standard CPU and GPU instances.",
+  "site": "https://www.koyeb.com/blog/koyeb-for-startups-accelerate-with-credits-for-high-performance-infrastructure",
+  "group": "Cloud",
+  "provider": "Koyeb",
+  "amount": 30000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

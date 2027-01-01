@@ -1,0 +1,12 @@
+{
+  "name": "Finance Accelerator",
+  "text": "Free finance function (CFO advisory, bookkeeping, forecasts), valued ~$10,000.",
+  "site": "https://www.upwardinsights.com/accelerator",
+  "group": "Perks",
+  "provider": "Upward Insights",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

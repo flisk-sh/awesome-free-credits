@@ -1,0 +1,12 @@
+{
+  "name": "pyannoteAI Startup Program",
+  "text": "Up to $3,000 in pyannoteAI API credits valid for 12 months.",
+  "site": "https://www.pyannote.ai/startup-program",
+  "group": "AI",
+  "provider": "pyannoteAI",
+  "amount": 3000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

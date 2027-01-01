@@ -1,0 +1,12 @@
+{
+  "name": "TinyFish for Startups",
+  "text": "Up to $7,000 or $12,000 in value by tier, including free API usage and wallet credit.",
+  "site": "https://www.tinyfish.ai/startups",
+  "group": "AI",
+  "provider": "TinyFish",
+  "amount": 12000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Daytona Startup Grid",
+  "text": "$10K in Daytona sandbox credits on approval, up to $100k.",
+  "site": "https://www.daytona.io/startups",
+  "group": "Cloud",
+  "provider": "Daytona",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

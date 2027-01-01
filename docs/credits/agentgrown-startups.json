@@ -1,0 +1,12 @@
+{
+  "name": "AgentGrown Startups Program",
+  "text": "6 months of Launch free, plus up to $5,000 extra usage for VC-backed teams.",
+  "site": "https://agentgrown.com/startups",
+  "group": "AI",
+  "provider": "AgentGrown",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

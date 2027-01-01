@@ -1,0 +1,12 @@
+{
+  "name": "Akamai Cloud Rise",
+  "text": "$500 to $120,000 in Akamai Cloud credits in year one, then discounts.",
+  "site": "https://www.akamai.com/cloud/start-ups/rise",
+  "group": "Cloud",
+  "provider": "Akamai",
+  "amount": 120000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

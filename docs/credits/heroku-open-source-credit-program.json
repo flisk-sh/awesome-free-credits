@@ -1,0 +1,12 @@
+{
+  "name": "Heroku Open Source Software Credit Program",
+  "text": "Monthly Heroku credits for 12 months for open source projects; most $25 to $500 a month.",
+  "site": "https://www.heroku.com/open-source-credit-program/",
+  "group": "Cloud",
+  "provider": "Heroku (Salesforce)",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-07"
+}

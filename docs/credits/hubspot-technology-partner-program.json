@@ -1,0 +1,12 @@
+{
+  "name": "HubSpot Technology Partner Program",
+  "text": "HubSpot Marketplace listing and tier-based partner benefits for app developers.",
+  "site": "https://www.hubspot.com/partners/technology",
+  "group": "Partner",
+  "provider": "HubSpot",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25"
+}

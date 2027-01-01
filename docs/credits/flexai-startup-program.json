@@ -1,0 +1,12 @@
+{
+  "name": "FlexAI Startup Program",
+  "text": "$1,000 in Token Factory credit, then discounts on inference and dedicated GPUs.",
+  "site": "https://flex.ai/startups",
+  "group": "AI",
+  "provider": "FlexAI",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

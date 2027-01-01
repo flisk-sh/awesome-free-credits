@@ -1,0 +1,12 @@
+{
+  "name": "Algolia Startup Program",
+  "text": "$10,000 in Algolia credits, valid for 12 months.",
+  "site": "https://www.algolia.com/industries/startups",
+  "group": "Cloud",
+  "provider": "Algolia",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

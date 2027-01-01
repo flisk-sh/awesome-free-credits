@@ -1,0 +1,12 @@
+{
+  "name": "fal Startup Program",
+  "text": "$1,000 in fal credits, growing to $5,000 as monthly usage grows.",
+  "site": "https://fal.ai/startup-program",
+  "group": "AI",
+  "provider": "fal",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

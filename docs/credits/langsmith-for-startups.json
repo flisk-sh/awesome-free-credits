@@ -1,0 +1,12 @@
+{
+  "name": "LangSmith for Startups",
+  "text": "$10K in LangSmith credits on the Scale tier; discounted seats on Build.",
+  "site": "https://www.langchain.com/startups",
+  "group": "AI",
+  "provider": "LangChain",
+  "amount": 10000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

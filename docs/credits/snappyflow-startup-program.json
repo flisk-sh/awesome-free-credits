@@ -1,0 +1,12 @@
+{
+  "name": "SnappyFlow for Startups",
+  "text": "Up to $2,000 in SnappyFlow credits; the page gives the base amount as both $500 and $200.",
+  "site": "https://www.snappyflow.io/startup",
+  "group": "Perks",
+  "provider": "SnappyFlow",
+  "amount": 2000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Hatchet for Startups",
+  "text": "$3,000 in Hatchet Cloud credits for your first 12 months, applied to usage past the free tier.",
+  "site": "https://hatchet.run/startups",
+  "group": "Perks",
+  "provider": "Hatchet",
+  "amount": 3000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

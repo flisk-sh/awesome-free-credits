@@ -1,0 +1,12 @@
+{
+  "name": "Vultr Digital Start-up Program",
+  "text": "Up to $100K in cloud credits and 35% long-term discounts.",
+  "site": "https://discover.vultr.com/startup-program",
+  "group": "Cloud",
+  "provider": "Vultr",
+  "amount": 100000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

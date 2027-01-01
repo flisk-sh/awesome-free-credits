@@ -1,0 +1,12 @@
+{
+  "name": "OVHcloud Startup Program",
+  "text": "EUR 10,000 (Start) or up to EUR 100,000 (Scale) in OVHcloud credits for 12 months.",
+  "site": "https://startup.ovhcloud.com/en/",
+  "group": "Cloud",
+  "provider": "OVHcloud",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

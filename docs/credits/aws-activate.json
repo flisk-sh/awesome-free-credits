@@ -1,0 +1,12 @@
+{
+  "name": "AWS Activate Credits",
+  "text": "Up to $200,000 in AWS credits; $1,000 for self-funded startups.",
+  "site": "https://aws.amazon.com/startups/credits/",
+  "group": "Cloud",
+  "provider": "Amazon Web Services",
+  "amount": 200000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

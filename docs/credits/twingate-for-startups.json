@@ -1,0 +1,12 @@
+{
+  "name": "Twingate for Startups",
+  "text": "One year of the Twingate Enterprise for Startups plan free for up to 50 users.",
+  "site": "https://www.twingate.com/startup-program",
+  "group": "Perks",
+  "provider": "Twingate",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "GitHub Copilot Student",
+  "text": "Free GitHub Copilot for students who are verified by GitHub Education.",
+  "site": "https://docs.github.com/copilot/how-tos/manage-your-account/free-access-with-copilot-student",
+  "group": "AI",
+  "provider": "GitHub",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-10-28",
+  "ai": [
+    "GitHub Copilot"
+  ]
+}

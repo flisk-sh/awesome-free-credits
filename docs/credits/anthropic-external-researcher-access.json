@@ -1,0 +1,15 @@
+{
+  "name": "External Researcher Access",
+  "text": "$1,000 in Claude API credits for research on AI safety and alignment.",
+  "site": "https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program",
+  "group": "AI",
+  "provider": "Anthropic",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2027-01-01",
+  "ai": [
+    "Claude"
+  ]
+}

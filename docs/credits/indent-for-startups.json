@@ -1,0 +1,12 @@
+{
+  "name": "Indent for Startups",
+  "text": "$10k in Indent credits, loaded into your account the day you are approved.",
+  "site": "https://indent.com/startups",
+  "group": "AI",
+  "provider": "Indent",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

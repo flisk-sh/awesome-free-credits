@@ -1,0 +1,12 @@
+{
+  "name": "CircleCI Open Source Plan",
+  "text": "Up to 400,000 monthly Linux, Arm and Docker build credits.",
+  "site": "https://circleci.com/open-source/",
+  "group": "Open source",
+  "provider": "CircleCI",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

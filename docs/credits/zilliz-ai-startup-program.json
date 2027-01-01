@@ -1,0 +1,12 @@
+{
+  "name": "Zilliz AI Startup Program",
+  "text": "Up to $10,000 in Zilliz Cloud credits for 12 months.",
+  "site": "https://zilliz.com/zilliz-for-startups",
+  "group": "Cloud",
+  "provider": "Zilliz",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

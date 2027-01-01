@@ -1,0 +1,12 @@
+{
+  "name": "Corti for Startups",
+  "text": "Up to $5,000 in credits across Corti Models and the speech, coding and agent APIs.",
+  "site": "https://corti.ai/startups",
+  "group": "AI",
+  "provider": "Corti",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

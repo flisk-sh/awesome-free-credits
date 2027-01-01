@@ -1,0 +1,12 @@
+{
+  "name": "Linkup Startup Program",
+  "text": "One-time credit of up to $20,000, described as 4,000,000+ search API calls.",
+  "site": "https://www.linkup.so/startups",
+  "group": "AI",
+  "provider": "Linkup",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

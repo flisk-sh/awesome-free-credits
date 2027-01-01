@@ -1,0 +1,12 @@
+{
+  "name": "Cribl for Startups",
+  "text": "Free credits for Cribl.Cloud, with access to all Cribl.Cloud products including Cribl Stream and Cribl Search.",
+  "site": "https://cribl.io/startup/",
+  "group": "Cloud",
+  "provider": "Cribl",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

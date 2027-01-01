@@ -1,0 +1,12 @@
+{
+  "name": "n8n Partner Program",
+  "text": "Free partner tracks for verified integrations, implementation and education.",
+  "site": "https://n8n.io/partners/",
+  "group": "Partner",
+  "provider": "n8n",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25"
+}

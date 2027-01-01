@@ -1,0 +1,12 @@
+{
+  "name": "Chargebee for Startups",
+  "text": "Chargebee Billing free until you bill your first $1M in cumulative revenue.",
+  "site": "https://www.chargebee.com/startups/",
+  "group": "Perks",
+  "provider": "Chargebee",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

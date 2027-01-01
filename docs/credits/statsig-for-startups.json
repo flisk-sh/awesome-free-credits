@@ -1,0 +1,12 @@
+{
+  "name": "Statsig for Startups",
+  "text": "All Statsig Enterprise-tier features for 12 months.",
+  "site": "https://www.statsig.com/startups",
+  "group": "Perks",
+  "provider": "Statsig",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

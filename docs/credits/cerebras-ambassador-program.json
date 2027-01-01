@@ -1,0 +1,12 @@
+{
+  "name": "Cerebras Ambassador Program",
+  "text": "Cerebras compute credits and a budget for local developer events.",
+  "site": "https://www.cerebras.ai/ambassadors",
+  "group": "Ambassador",
+  "provider": "Cerebras",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25"
+}

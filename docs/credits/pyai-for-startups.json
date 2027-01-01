@@ -1,0 +1,12 @@
+{
+  "name": "PyAI for Startups",
+  "text": "Up to $100,000 in voice AI credits from a $10M program pool for 200+ startups.",
+  "site": "https://pyai.com/startups",
+  "group": "AI",
+  "provider": "PyAI",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

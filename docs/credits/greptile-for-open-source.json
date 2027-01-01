@@ -1,0 +1,12 @@
+{
+  "name": "Greptile Open Source Program",
+  "text": "Free Greptile code reviews and runtime testing for qualifying repositories.",
+  "site": "https://www.greptile.com/open-source",
+  "group": "Open source",
+  "provider": "Greptile",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31"
+}

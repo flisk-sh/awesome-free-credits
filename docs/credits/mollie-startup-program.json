@@ -1,0 +1,12 @@
+{
+  "name": "Mollie Startup Program",
+  "text": "Waived fees on your next EUR 75K to EUR 1M in payment processing, plus priority support.",
+  "site": "https://www.mollie.com/solutions/payments-for-startups",
+  "group": "Perks",
+  "provider": "Mollie",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

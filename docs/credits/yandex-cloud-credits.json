@@ -1,0 +1,12 @@
+{
+  "name": "Yandex Cloud credits for trial",
+  "text": "Up to $20 000 in Yandex Cloud grants, excluding VAT.",
+  "site": "https://yandex.cloud/en/cloud-credits-for-trial",
+  "group": "Cloud",
+  "provider": "Yandex Cloud",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

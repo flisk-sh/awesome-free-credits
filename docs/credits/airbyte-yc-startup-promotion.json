@@ -1,0 +1,12 @@
+{
+  "name": "Airbyte Y Combinator Startup Promotion",
+  "text": "$75,000 in Airbyte credits for eligible companies.",
+  "site": "https://airbyte.com/company/ycombinator-startup-promotion",
+  "group": "Cloud",
+  "provider": "Airbyte",
+  "amount": 75000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

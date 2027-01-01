@@ -1,0 +1,12 @@
+{
+  "name": "n8n Startup plan",
+  "text": "Business plan with 40K workflow executions for 333 EUR/month billed annually.",
+  "site": "https://n8n.io/pricing/startup-plan/",
+  "group": "Perks",
+  "provider": "n8n",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

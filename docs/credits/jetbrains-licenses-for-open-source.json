@@ -1,0 +1,12 @@
+{
+  "name": "Licenses for Open Source Development",
+  "text": "Free All Products Pack subscriptions for qualifying open-source maintainers.",
+  "site": "https://www.jetbrains.com/community/opensource/",
+  "group": "Open source",
+  "provider": "JetBrains",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

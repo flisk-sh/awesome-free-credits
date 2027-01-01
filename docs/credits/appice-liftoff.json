@@ -1,0 +1,12 @@
+{
+  "name": "Appice Liftoff Startup Programme",
+  "text": "Up to $50,000 in credits by stage: Pre-seed $10K, Seed $25K, Series A up to $50K.",
+  "site": "https://appice.ai/startup",
+  "group": "AI",
+  "provider": "Appice",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

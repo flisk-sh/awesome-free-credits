@@ -1,0 +1,12 @@
+{
+  "name": "Nebius for Startups",
+  "text": "Up to $50,000 in Nebius AI Cloud or Token Factory credits.",
+  "site": "https://nebius.com/startups",
+  "group": "Cloud",
+  "provider": "Nebius",
+  "amount": 50000,
+  "access": "invite",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

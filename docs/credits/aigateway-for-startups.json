@@ -1,0 +1,12 @@
+{
+  "name": "AIgateway for Startups",
+  "text": "Up to $5,000 in credits for AIgateway's multi-model API, credited to your AIgateway balance on approval.",
+  "site": "https://aigateway.sh/startups",
+  "group": "AI",
+  "provider": "AIgateway",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

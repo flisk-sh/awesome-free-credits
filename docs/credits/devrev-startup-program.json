@@ -1,0 +1,12 @@
+{
+  "name": "DevRev Startup Program",
+  "text": "\"12 months free\": up to $10k in credits at sign-up, 50% off your first paid commitments.",
+  "site": "https://devrev.ai/startups/apply",
+  "group": "AI",
+  "provider": "DevRev",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

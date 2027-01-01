@@ -1,0 +1,12 @@
+{
+  "name": "Layercode Startup Program",
+  "text": "$2,000 in Layercode credits, a dedicated Slack channel with the engineering team and priority access to new features.",
+  "site": "https://layercode.com/startups",
+  "group": "AI",
+  "provider": "Layercode",
+  "amount": 2000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "MSG91 Startup Program",
+  "text": "Startup Balance for 6 months, usable as one of: 25,000 SMS credits per month.",
+  "site": "https://msg91.com/startups/",
+  "group": "Perks",
+  "provider": "MSG91",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

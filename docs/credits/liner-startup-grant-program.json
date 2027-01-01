@@ -1,0 +1,12 @@
+{
+  "name": "Liner Startup Grant Program",
+  "text": "Up to $1,000 in Liner API credits across the Liner Search API and Search Agent API.",
+  "site": "https://build.liner.com/blog/liner-startup-grant-program",
+  "group": "AI",
+  "provider": "Liner",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

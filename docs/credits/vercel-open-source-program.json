@@ -1,0 +1,12 @@
+{
+  "name": "Vercel Open Source Program",
+  "text": "$3,600 in Vercel credits over three years, plus starter-pack offers.",
+  "site": "https://vercel.com/open-source-program",
+  "group": "Open source",
+  "provider": "Vercel",
+  "amount": 3600,
+  "access": "direct",
+  "openSource": true,
+  "status": "closed",
+  "checked": "2026-12-30"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Datadog for Startups",
+  "text": "Up to $100k in Datadog credits for the first year.",
+  "site": "https://www.datadoghq.com/partner/datadog-for-startups/",
+  "group": "Perks",
+  "provider": "Datadog",
+  "amount": 100000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

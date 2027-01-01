@@ -1,0 +1,12 @@
+{
+  "name": "Confluent for Startups",
+  "text": "Up to one year of Confluent Cloud (managed Apache Kafka and Flink) through free product credits.",
+  "site": "https://www.confluent.io/startups/",
+  "group": "Cloud",
+  "provider": "Confluent",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

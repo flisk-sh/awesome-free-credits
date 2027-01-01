@@ -1,0 +1,12 @@
+{
+  "name": "Cloudflare for Startups",
+  "text": "Up to $350,000 in Cloudflare credits for one year, in three tiers.",
+  "site": "https://www.cloudflare.com/startups/",
+  "group": "Cloud",
+  "provider": "Cloudflare",
+  "amount": 350000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tencent RTC Startups Program",
+  "text": "Free Tencent RTC credits worth up to $3000 for eligible startups.",
+  "site": "https://trtc.io/start-up",
+  "group": "AI",
+  "provider": "Tencent RTC",
+  "amount": 3000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

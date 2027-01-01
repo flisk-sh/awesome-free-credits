@@ -1,0 +1,12 @@
+{
+  "name": "Zapier Startups and Investor Partner Program",
+  "text": "A $500 Zapier credit (\"roughly four months of our Team plan\"), a free AI enablement session.",
+  "site": "https://zapier.com/partners/startups-and-investors",
+  "group": "Perks",
+  "provider": "Zapier",
+  "amount": 500,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

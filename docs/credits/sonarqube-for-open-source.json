@@ -1,0 +1,12 @@
+{
+  "name": "SonarQube for OSS",
+  "text": "Free SonarQube analysis for open-source projects.",
+  "site": "https://www.sonarsource.com/open-source/",
+  "group": "Open source",
+  "provider": "Sonar",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

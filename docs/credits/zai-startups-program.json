@@ -1,0 +1,15 @@
+{
+  "name": "Z.ai Startups Program",
+  "text": "Free API credits \"up to 1B tokens\" plus volume pricing on GLM models, priority support with priority rate limits.",
+  "site": "https://startup.z.ai/",
+  "group": "AI",
+  "provider": "Z.ai",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07",
+  "ai": [
+    "GLM"
+  ]
+}

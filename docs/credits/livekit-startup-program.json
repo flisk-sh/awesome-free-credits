@@ -1,0 +1,12 @@
+{
+  "name": "LiveKit Startup Program",
+  "text": "$23K in total: a year of the Scale plan plus LiveKit Cloud and inference credits.",
+  "site": "https://livekit.com/startups",
+  "group": "AI",
+  "provider": "LiveKit",
+  "amount": 23000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

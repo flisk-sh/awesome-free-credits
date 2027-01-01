@@ -1,0 +1,12 @@
+{
+  "name": "Mapbox Geocoding Evaluation",
+  "text": "Up to 1 million free Geocoding API requests for evaluation.",
+  "site": "https://www.mapbox.com/geocoding/evaluation",
+  "group": "Perks",
+  "provider": "Mapbox",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

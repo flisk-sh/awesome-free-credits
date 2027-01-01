@@ -1,0 +1,12 @@
+{
+  "name": "You.com Startup Grant Program",
+  "text": "Up to $1,000 in API credits across the Web Search, Contents and Research APIs.",
+  "site": "https://you.com/startup-grant",
+  "group": "AI",
+  "provider": "You.com",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

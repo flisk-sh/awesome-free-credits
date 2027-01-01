@@ -1,0 +1,12 @@
+{
+  "name": "Sanity Startup Program",
+  "text": "One year of free access to Sanity's Growth plan, which the page values at up to $9,000.",
+  "site": "https://www.sanity.io/startups",
+  "group": "Perks",
+  "provider": "Sanity",
+  "amount": 9000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

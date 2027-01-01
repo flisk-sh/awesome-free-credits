@@ -1,0 +1,12 @@
+{
+  "name": "Requesty Startup Program",
+  "text": "$1,000 in credits, spendable on any model on the gateway across 30+ providers.",
+  "site": "https://www.requesty.ai/startup",
+  "group": "AI",
+  "provider": "Requesty",
+  "amount": 1000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

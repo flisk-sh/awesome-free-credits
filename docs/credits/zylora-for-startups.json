@@ -1,0 +1,12 @@
+{
+  "name": "Zylora for Startups",
+  "text": "One-time GPU credits from $25 to $2,500 by tier.",
+  "site": "https://zylora.dev/startups/",
+  "group": "Cloud",
+  "provider": "Zylora",
+  "amount": 2500,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

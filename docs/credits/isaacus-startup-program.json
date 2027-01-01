@@ -1,0 +1,12 @@
+{
+  "name": "Isaacus Startup Program",
+  "text": "US$5,000 in free API credits plus 50% off usage for the first year.",
+  "site": "https://isaacus.com/startups",
+  "group": "AI",
+  "provider": "Isaacus",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

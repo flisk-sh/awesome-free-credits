@@ -1,0 +1,12 @@
+{
+  "name": "Atlassian for Startups",
+  "text": "Atlassian Cloud products free for 12 months for up to 50 users.",
+  "site": "https://www.atlassian.com/software/startups",
+  "group": "Perks",
+  "provider": "Atlassian",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Google for Startups Cloud Program",
+  "text": "Up to $350,000 in Google Cloud credits over two years.",
+  "site": "https://cloud.google.com/startup",
+  "group": "Cloud",
+  "provider": "Google Cloud",
+  "amount": 350000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

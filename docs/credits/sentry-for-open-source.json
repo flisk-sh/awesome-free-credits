@@ -1,0 +1,12 @@
+{
+  "name": "Sentry for Open Source",
+  "text": "Free Sentry sponsorship plan with Business features and no term limit.",
+  "site": "https://sentry.io/for/open-source/",
+  "group": "Open source",
+  "provider": "Sentry",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

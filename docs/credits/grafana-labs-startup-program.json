@@ -1,0 +1,12 @@
+{
+  "name": "Grafana Labs Startup Program",
+  "text": "Up to $100,000 in Grafana Cloud credits for 12 months or until the next funding round.",
+  "site": "https://grafana.com/blog/grafana-labs-startup-program/",
+  "group": "Cloud",
+  "provider": "Grafana Labs",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

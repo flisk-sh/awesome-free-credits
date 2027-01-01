@@ -1,0 +1,12 @@
+{
+  "name": "Vonage for Startups",
+  "text": "Up to $75,000 in Vonage API credits plus tailored support.",
+  "site": "https://developer.vonage.com/en/startups",
+  "group": "AI",
+  "provider": "Vonage",
+  "amount": 75000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Runpod Startup Program",
+  "text": "$1K to $5K in Runpod credits, or bonus credits on a commit.",
+  "site": "https://www.runpod.io/startup-program",
+  "group": "Cloud",
+  "provider": "Runpod",
+  "amount": 5000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

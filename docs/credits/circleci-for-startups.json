@@ -1,0 +1,12 @@
+{
+  "name": "CircleCI for Startups",
+  "text": "Up to $20,000 in CircleCI compute credits, for up to 24 months.",
+  "site": "https://circleci.com/startup-program/",
+  "group": "Perks",
+  "provider": "CircleCI",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

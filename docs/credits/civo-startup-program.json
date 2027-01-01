@@ -1,0 +1,12 @@
+{
+  "name": "Civo Startup Program",
+  "text": "Cloud credits by tier: Launchpad up to $1,000, Propel up to $10,000, Elevate up to $50,000, with technical support.",
+  "site": "https://www.civo.com/startup-program",
+  "group": "Cloud",
+  "provider": "Civo",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Build.io Startup Program",
+  "text": "$50,000 in credits (For startups tier) or $200,000 in credits.",
+  "site": "https://build.io/startups",
+  "group": "Cloud",
+  "provider": "Build.io",
+  "amount": 200000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

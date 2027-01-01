@@ -1,0 +1,12 @@
+{
+  "name": "Kong for Startups",
+  "text": "Up to $100,000 in Kong Konnect Plus credits, valid for 12 months, then 50% off list pricing for 24 months.",
+  "site": "https://konghq.com/solutions/startup-program",
+  "group": "Perks",
+  "provider": "Kong",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

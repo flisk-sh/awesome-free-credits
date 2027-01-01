@@ -1,0 +1,12 @@
+{
+  "name": "Viam Launchpad",
+  "text": "$30K in Viam platform credits within a six-month robotics incubator.",
+  "site": "https://www.viam.com/launchpad",
+  "group": "Perks",
+  "provider": "Viam",
+  "amount": 30000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

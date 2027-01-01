@@ -1,0 +1,12 @@
+{
+  "name": "ClickHouse Cloud Startup Offer",
+  "text": "$5,000 in ClickHouse Cloud credits valid for 12 months, ClickHouse Basic Support, a joint blog post and promotion.",
+  "site": "https://clickhouse.com/startup-offer",
+  "group": "Cloud",
+  "provider": "ClickHouse",
+  "amount": 5000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

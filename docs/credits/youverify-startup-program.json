@@ -1,0 +1,12 @@
+{
+  "name": "Youverify Startup Program",
+  "text": "Up to $2,000 in Youverify OS (YV OS) credits for selected startups.",
+  "site": "https://startup.youverify.co/",
+  "group": "Perks",
+  "provider": "Youverify",
+  "amount": 2000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

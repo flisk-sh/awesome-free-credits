@@ -1,0 +1,12 @@
+{
+  "name": "Cloudflare Project Alexandria",
+  "text": "Recurring annual Cloudflare credits and upgrades tailored to the project.",
+  "site": "https://www.cloudflare.com/lp/project-alexandria/",
+  "group": "Open source",
+  "provider": "Cloudflare",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Keenable AI Startups Program",
+  "text": "$5,000 in Keenable credits valid for 6 months across all Keenable products.",
+  "site": "https://keenable.ai/startups",
+  "group": "AI",
+  "provider": "Keenable",
+  "amount": 5000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

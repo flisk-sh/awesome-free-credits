@@ -1,0 +1,15 @@
+{
+  "name": "OpenAI Researcher Access",
+  "text": "Up to $1,000 in OpenAI API credits for 12 months for research at universities and nonprofits.",
+  "site": "https://openai.com/science/researcher-access/",
+  "group": "AI",
+  "provider": "OpenAI",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-30",
+  "ai": [
+    "ChatGPT and OpenAI"
+  ]
+}

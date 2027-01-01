@@ -1,0 +1,12 @@
+{
+  "name": "Linear startup program",
+  "text": "Free access to Linear's Business plan for startups affiliated with a Linear partner.",
+  "site": "https://linear.app/startups",
+  "group": "Perks",
+  "provider": "Linear",
+  "amount": null,
+  "access": "invite",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

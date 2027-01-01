@@ -1,0 +1,12 @@
+{
+  "name": "Telnyx Startups Program",
+  "text": "$20,000 in credits for voice AI (STT, TTS, LLM inference on open-source models on Telnyx infrastructure).",
+  "site": "https://telnyx.com/startups-program",
+  "group": "AI",
+  "provider": "Telnyx",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

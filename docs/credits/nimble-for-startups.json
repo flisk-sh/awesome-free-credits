@@ -1,0 +1,12 @@
+{
+  "name": "Nimble for Startups",
+  "text": "Up to $20,000 in Nimble usage credits in three stages: $2,500 on approval.",
+  "site": "https://www.nimbleway.com/startups",
+  "group": "Cloud",
+  "provider": "Nimble",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

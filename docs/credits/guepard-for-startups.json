@@ -1,0 +1,12 @@
+{
+  "name": "Guepard for Startups",
+  "text": "Up to $30,000 in Guepard platform credits, 12 months to use them from activation.",
+  "site": "https://guepard.run/startups",
+  "group": "Cloud",
+  "provider": "Guepard",
+  "amount": 30000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

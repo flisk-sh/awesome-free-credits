@@ -1,0 +1,15 @@
+{
+  "name": "GitHub for Startups",
+  "text": "$10,000 in GitHub credits for up to 12 months.",
+  "site": "https://github.com/enterprise/startups",
+  "group": "Perks",
+  "provider": "GitHub",
+  "amount": 10000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07",
+  "ai": [
+    "GitHub Copilot"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Svix for Startups",
+  "text": "$12,000 in Svix credits, valid for 12 months ($1k per month).",
+  "site": "https://www.svix.com/startups/",
+  "group": "AI",
+  "provider": "Svix",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

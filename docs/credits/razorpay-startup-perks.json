@@ -1,0 +1,12 @@
+{
+  "name": "Razorpay Startup Perks",
+  "text": "Up to INR 1 Cr in benefits incl. free payment processing, SaaS perks and banking.",
+  "site": "https://razorpay.com/m/startup-perks/",
+  "group": "Perks",
+  "provider": "Razorpay",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

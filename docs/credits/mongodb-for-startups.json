@@ -1,0 +1,12 @@
+{
+  "name": "MongoDB for Startups",
+  "text": "Up to $15,000 in MongoDB Atlas credits.",
+  "site": "https://www.mongodb.com/solutions/startups",
+  "group": "Cloud",
+  "provider": "MongoDB",
+  "amount": 15000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

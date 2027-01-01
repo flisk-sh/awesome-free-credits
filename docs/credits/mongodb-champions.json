@@ -1,0 +1,12 @@
+{
+  "name": "MongoDB Champions Program",
+  "text": "MongoDB product previews, peer networking and speaking support.",
+  "site": "https://www.mongodb.com/community/champions",
+  "group": "Ambassador",
+  "provider": "MongoDB",
+  "amount": null,
+  "access": "invite",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-30"
+}

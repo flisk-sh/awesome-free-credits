@@ -1,0 +1,12 @@
+{
+  "name": "Azion Scale Up",
+  "text": "Up to $120,000 in incentive credits, full access to all Azion products and features.",
+  "site": "https://www.azion.com/en/lp/azion-scale-up/",
+  "group": "Cloud",
+  "provider": "Azion",
+  "amount": 120000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

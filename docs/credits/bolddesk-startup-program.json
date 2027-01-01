@@ -1,0 +1,12 @@
+{
+  "name": "BoldDesk Startup Program",
+  "text": "Help desk free for 12 months, up to 5 agents and 1,000 AI credits a month.",
+  "site": "https://www.bolddesk.com/help-desk-software-for-startups",
+  "group": "Perks",
+  "provider": "BoldDesk",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NVIDIA Inception",
+  "text": "Free cloud credits, hardware pricing and training; no amount stated.",
+  "site": "https://www.nvidia.com/en-us/startups/",
+  "group": "Cloud",
+  "provider": "NVIDIA",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

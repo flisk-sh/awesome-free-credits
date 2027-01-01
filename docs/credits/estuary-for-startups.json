@@ -1,0 +1,12 @@
+{
+  "name": "Estuary for Startups",
+  "text": "$2,000 in Estuary Cloud plan usage credits valid for 12 months.",
+  "site": "https://estuary.dev/startup/",
+  "group": "Cloud",
+  "provider": "Estuary",
+  "amount": 2000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

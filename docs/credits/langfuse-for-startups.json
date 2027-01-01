@@ -1,0 +1,12 @@
+{
+  "name": "Langfuse for Startups",
+  "text": "US$2,000 in Langfuse Cloud credits for 12 months (US$10,000 for YC companies).",
+  "site": "https://langfuse.com/startups",
+  "group": "AI",
+  "provider": "Langfuse",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

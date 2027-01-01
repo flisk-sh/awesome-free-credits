@@ -1,0 +1,15 @@
+{
+  "name": "AI for Science",
+  "text": "Up to $20,000 in Claude API credits over six months for academic and nonprofit research.",
+  "site": "https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program",
+  "group": "AI",
+  "provider": "Anthropic",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2027-01-01",
+  "ai": [
+    "Claude"
+  ]
+}

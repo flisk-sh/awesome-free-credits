@@ -1,0 +1,12 @@
+{
+  "name": "Modern Treasury YC Program",
+  "text": "$20,000 in Modern Treasury credits for 12 months for current YC batch companies.",
+  "site": "https://www.moderntreasury.com/ycprogram",
+  "group": "Perks",
+  "provider": "Modern Treasury",
+  "amount": 20000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

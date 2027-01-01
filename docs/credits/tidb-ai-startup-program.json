@@ -1,0 +1,12 @@
+{
+  "name": "TiDB AI Startup Program",
+  "text": "Up to $100,000 in TiDB Cloud credits.",
+  "site": "https://www.pingcap.com/tidb-ai-startup-program/",
+  "group": "Cloud",
+  "provider": "PingCAP",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

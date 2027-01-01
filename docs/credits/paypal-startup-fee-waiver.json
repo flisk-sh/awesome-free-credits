@@ -1,0 +1,12 @@
+{
+  "name": "PayPal for Startups Fee Waiver",
+  "text": "Up to $500K in waived PayPal Checkout and domestic processing fees for 12 months.",
+  "site": "https://www.paypal.com/us/business/startups",
+  "group": "Perks",
+  "provider": "PayPal",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

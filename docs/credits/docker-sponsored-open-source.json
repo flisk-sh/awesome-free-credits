@@ -1,0 +1,12 @@
+{
+  "name": "Docker-Sponsored Open Source Program",
+  "text": "Free one-year Docker Team subscription and a verified Docker Hub badge.",
+  "site": "https://www.docker.com/community/open-source/application/",
+  "group": "Open source",
+  "provider": "Docker",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DeepStart",
+  "text": "About 50 billion free inference tokens (\"~50,000,000,000 free tokens\", priced at DeepSeek V4 Flash prices).",
+  "site": "https://deepinfra.com/deepstart",
+  "group": "AI",
+  "provider": "DeepInfra",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07",
+  "ai": [
+    "DeepSeek"
+  ]
+}

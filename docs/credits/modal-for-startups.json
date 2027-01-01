@@ -1,0 +1,12 @@
+{
+  "name": "Modal for Startups",
+  "text": "Free GPU credits for one year; amount not stated.",
+  "site": "https://modal.com/startups",
+  "group": "Cloud",
+  "provider": "Modal",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

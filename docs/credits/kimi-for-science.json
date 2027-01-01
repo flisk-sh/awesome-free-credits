@@ -1,0 +1,15 @@
+{
+  "name": "Kimi for Science",
+  "text": "Up to $20,000 in Kimi API credits for research (CNY 150,000 on the Chinese page).",
+  "site": "https://www.kimi.ai/news/kimi-for-science-program",
+  "group": "AI",
+  "provider": "Moonshot AI",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07",
+  "ai": [
+    "Kimi"
+  ]
+}

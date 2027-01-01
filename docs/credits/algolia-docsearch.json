@@ -1,0 +1,12 @@
+{
+  "name": "DocSearch",
+  "text": "Free hosted search and indexing for open-source and technical docs.",
+  "site": "https://docsearch.algolia.com/",
+  "group": "Open source",
+  "provider": "Algolia",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

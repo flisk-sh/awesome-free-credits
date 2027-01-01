@@ -1,0 +1,12 @@
+{
+  "name": "Mergify Startup Program",
+  "text": "Mergify's plan free for a maximum of 12 months and 50 developer seats.",
+  "site": "https://mergify.com/startups",
+  "group": "Perks",
+  "provider": "Mergify",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

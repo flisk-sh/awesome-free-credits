@@ -1,0 +1,12 @@
+{
+  "name": "Denvr AI Ascend",
+  "text": "$1,000 to $25,000 in Denvr AI compute credits, with spend-based rewards later.",
+  "site": "https://www.denvr.com/ai-ascend",
+  "group": "Cloud",
+  "provider": "Denvr Dataworks",
+  "amount": 25000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

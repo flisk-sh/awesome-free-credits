@@ -1,0 +1,12 @@
+{
+  "name": "GitLab for Open Source",
+  "text": "GitLab Ultimate and 50,000 compute minutes for qualifying open-source projects.",
+  "site": "https://about.gitlab.com/solutions/open-source/",
+  "group": "Open source",
+  "provider": "GitLab",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

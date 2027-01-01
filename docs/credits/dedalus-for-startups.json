@@ -1,0 +1,12 @@
+{
+  "name": "Dedalus for Startups",
+  "text": "$3,000 in Dedalus credits, plus 24/7 email support, a personalized Slack support channel and a stack review.",
+  "site": "https://www.dedaluslabs.ai/startup",
+  "group": "AI",
+  "provider": "Dedalus Labs",
+  "amount": 3000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

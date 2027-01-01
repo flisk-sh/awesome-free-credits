@@ -1,0 +1,12 @@
+{
+  "name": "Hoplite for Open Source",
+  "text": "Five Hoplite Team seats, $200 per month in credits and a 10% match on extra credits.",
+  "site": "https://hoplite.com/oss",
+  "group": "Open source",
+  "provider": "Hoplite",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31"
+}

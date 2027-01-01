@@ -1,0 +1,12 @@
+{
+  "name": "GitLab for Startups",
+  "text": "Free GitLab Ultimate for a year for seed startups; discounts for Series A and B.",
+  "site": "https://about.gitlab.com/solutions/startups/",
+  "group": "Perks",
+  "provider": "GitLab",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

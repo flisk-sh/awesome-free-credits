@@ -1,0 +1,12 @@
+{
+  "name": "Stackby for Startups",
+  "text": "$500 in Stackby credits toward Business or Economy plans.",
+  "site": "https://stackby.com/startup-program",
+  "group": "Perks",
+  "provider": "Stackby",
+  "amount": 500,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

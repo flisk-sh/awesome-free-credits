@@ -1,0 +1,12 @@
+{
+  "name": "Fivetran Startup Program",
+  "text": "$50,000 of free usage on the Standard plan, to use over 12 months.",
+  "site": "https://www.fivetran.com/pricing/startups",
+  "group": "Cloud",
+  "provider": "Fivetran",
+  "amount": 50000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

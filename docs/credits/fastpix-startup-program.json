@@ -1,0 +1,12 @@
+{
+  "name": "FastPix Startup Program",
+  "text": "$600 in FastPix credits for a year plus 100,000 free streaming views a month.",
+  "site": "https://fastpix.com/startup-program",
+  "group": "AI",
+  "provider": "FastPix",
+  "amount": 600,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

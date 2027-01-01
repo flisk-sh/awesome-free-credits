@@ -1,0 +1,12 @@
+{
+  "name": "BrowserStack Open Source Program",
+  "text": "Unlimited desktop and mobile testing with BrowserStack Live, Automate and Percy.",
+  "site": "https://www.browserstack.com/open-source",
+  "group": "Open source",
+  "provider": "BrowserStack",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

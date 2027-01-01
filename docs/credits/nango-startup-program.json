@@ -1,0 +1,12 @@
+{
+  "name": "Nango Startup Program",
+  "text": "Up to $10,000 in Nango usage credits plus the Growth add-on free, all for six months.",
+  "site": "https://nango.dev/startup/",
+  "group": "AI",
+  "provider": "Nango",
+  "amount": 10000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

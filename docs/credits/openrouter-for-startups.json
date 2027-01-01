@@ -1,0 +1,12 @@
+{
+  "name": "OpenRouter for Startups",
+  "text": "Up to $3,000 in inference credits and 0% processing fees for 12 months.",
+  "site": "https://openrouter.ai/startups",
+  "group": "AI",
+  "provider": "OpenRouter",
+  "amount": 3000,
+  "access": "invite",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

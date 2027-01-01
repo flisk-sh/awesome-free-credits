@@ -1,0 +1,12 @@
+{
+  "name": "E2B for Startups",
+  "text": "One-time $20,000 in E2B sandbox credits plus the Pro tier.",
+  "site": "https://e2b.dev/startups",
+  "group": "Cloud",
+  "provider": "E2B",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

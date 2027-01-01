@@ -1,0 +1,12 @@
+{
+  "name": "Speechmatics Startup Program",
+  "text": "Up to $50k in Speechmatics usage credits, usable across real-time and batch speech-to-text, text-to-speech and on-prem.",
+  "site": "https://www.speechmatics.com/startup-program",
+  "group": "AI",
+  "provider": "Speechmatics",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

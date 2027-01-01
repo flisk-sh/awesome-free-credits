@@ -1,0 +1,12 @@
+{
+  "name": "AWS Community Builders",
+  "text": "AWS credits, technical webinars and support for community content.",
+  "site": "https://builder.aws.com/community/community-builders",
+  "group": "Ambassador",
+  "provider": "AWS",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "closed",
+  "checked": "2026-12-30"
+}

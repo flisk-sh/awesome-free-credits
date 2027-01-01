@@ -1,0 +1,12 @@
+{
+  "name": "Together AI Startup Accelerator",
+  "text": "Up to $50K in Together AI platform credits plus engineering hours.",
+  "site": "https://www.together.ai/startup-accelerator",
+  "group": "Cloud",
+  "provider": "Together AI",
+  "amount": 50000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

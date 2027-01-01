@@ -1,0 +1,12 @@
+{
+  "name": "UpCloud Startup Program",
+  "text": "$1,000 or $5,000 in UpCloud credits without backing; up to $25,000 for Tier 1, which needs affiliation.",
+  "site": "https://upcloud.com/global/upcloud-startup-program/",
+  "group": "Cloud",
+  "provider": "UpCloud",
+  "amount": 25000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

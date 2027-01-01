@@ -1,0 +1,12 @@
+{
+  "name": "Mux for Startups",
+  "text": "$500 in Mux credits, and depending on your investors you may be eligible for more.",
+  "site": "https://www.mux.com/startups",
+  "group": "Cloud",
+  "provider": "Mux",
+  "amount": 500,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

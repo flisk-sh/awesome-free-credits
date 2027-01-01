@@ -1,0 +1,12 @@
+{
+  "name": "Supabase Partner Program",
+  "text": "Supabase partner catalog listing, co-marketing and launch support.",
+  "site": "https://supabase.com/partners",
+  "group": "Partner",
+  "provider": "Supabase",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25"
+}

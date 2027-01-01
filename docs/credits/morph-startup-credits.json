@@ -1,0 +1,12 @@
+{
+  "name": "Morph Startup Credits",
+  "text": "Up to $1,000 in API credits, plus priority technical support and a direct Slack channel with the Morph team.",
+  "site": "https://www.morphllm.com/startups",
+  "group": "AI",
+  "provider": "Morph",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

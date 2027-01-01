@@ -1,0 +1,15 @@
+{
+  "name": "Codex for Open Source",
+  "text": "Six months of ChatGPT Pro with Codex, with conditional API credits and Codex Security access.",
+  "site": "https://developers.openai.com/community/codex-for-oss",
+  "group": "Open source",
+  "provider": "OpenAI",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31",
+  "ai": [
+    "ChatGPT and OpenAI"
+  ]
+}

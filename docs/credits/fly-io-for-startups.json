@@ -1,0 +1,12 @@
+{
+  "name": "Fly.io for Startups",
+  "text": "Up to $15,000 in Fly.io credits and a shared Slack channel with the Fly.io team.",
+  "site": "https://fly.io/startups/",
+  "group": "Cloud",
+  "provider": "Fly.io",
+  "amount": 15000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

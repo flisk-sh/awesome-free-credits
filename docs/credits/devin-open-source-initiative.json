@@ -1,0 +1,12 @@
+{
+  "name": "Devin Open Source Initiative",
+  "text": "$500 in Devin credits for qualifying open-source projects.",
+  "site": "https://cognition.com/blog/open-source-initiative-is-back",
+  "group": "Open source",
+  "provider": "Cognition",
+  "amount": 500,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31"
+}

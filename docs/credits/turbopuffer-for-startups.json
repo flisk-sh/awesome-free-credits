@@ -1,0 +1,12 @@
+{
+  "name": "turbopuffer for Startups",
+  "text": "$8,192 in credits for startups (under 50 employees and under $50M raised) or $2,048 in credits.",
+  "site": "https://turbopuffer.com/startups",
+  "group": "AI",
+  "provider": "turbopuffer",
+  "amount": 8192,
+  "access": "invite",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

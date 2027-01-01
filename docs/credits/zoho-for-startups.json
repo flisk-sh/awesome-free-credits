@@ -1,0 +1,12 @@
+{
+  "name": "Zoho for Startups",
+  "text": "Zoho Wallet Credits: $2,500 plus $1,500 more for domain hosting (360 days).",
+  "site": "https://www.zoho.com/startups/",
+  "group": "Perks",
+  "provider": "Zoho",
+  "amount": 4000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

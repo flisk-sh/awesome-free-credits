@@ -1,0 +1,12 @@
+{
+  "name": "Aiven for Startups",
+  "text": "From $12,000 up to $100,000 in Aiven credits over 12 months.",
+  "site": "https://aiven.io/startups",
+  "group": "Cloud",
+  "provider": "Aiven",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

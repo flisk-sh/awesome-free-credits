@@ -1,0 +1,12 @@
+{
+  "name": "OPM Startup Program",
+  "text": "Up to $2,500 (₹25,000) in OPM credits for 12 months, in two tiers.",
+  "site": "https://www.opmtechnologies.com/startups",
+  "group": "Perks",
+  "provider": "OPM Technologies",
+  "amount": 2500,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

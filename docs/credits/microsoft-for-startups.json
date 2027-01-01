@@ -1,0 +1,12 @@
+{
+  "name": "Microsoft for Startups",
+  "text": "Up to $150,000 in Azure credits, unlocked in stages.",
+  "site": "https://www.microsoft.com/en-us/startups",
+  "group": "Cloud",
+  "provider": "Microsoft",
+  "amount": 150000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

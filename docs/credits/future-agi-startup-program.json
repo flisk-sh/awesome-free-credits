@@ -1,0 +1,12 @@
+{
+  "name": "Future AGI Startup Program",
+  "text": "$6,000 in platform credits (described on the page as one year of free credits).",
+  "site": "https://futureagi.com/startups/",
+  "group": "AI",
+  "provider": "Future AGI",
+  "amount": 6000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

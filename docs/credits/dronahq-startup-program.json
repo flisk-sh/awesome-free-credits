@@ -1,0 +1,12 @@
+{
+  "name": "DronaHQ Startup Program",
+  "text": "$15,000 in DronaHQ platform credits, usable on any plan (user-based, usage-based or developer-only.",
+  "site": "https://www.dronahq.com/startup-program/",
+  "group": "Perks",
+  "provider": "DronaHQ",
+  "amount": 15000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

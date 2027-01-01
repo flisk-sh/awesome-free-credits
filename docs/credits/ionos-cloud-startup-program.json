@@ -1,0 +1,12 @@
+{
+  "name": "IONOS CLOUD Startup Program",
+  "text": "Up to $5,000 (SPARK) or $100,000 (ACCELERATE) in IONOS Cloud credits.",
+  "site": "https://cloud.ionos.com/startup-program",
+  "group": "Cloud",
+  "provider": "IONOS",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

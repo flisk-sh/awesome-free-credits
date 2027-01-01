@@ -1,0 +1,12 @@
+{
+  "name": "Socure Launch",
+  "text": "$1,000 a month in credits on the self-serve Socure Launch platform.",
+  "site": "https://www.socure.com/launch",
+  "group": "Perks",
+  "provider": "Socure",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

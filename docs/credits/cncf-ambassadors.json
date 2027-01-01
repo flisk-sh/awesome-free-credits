@@ -1,0 +1,12 @@
+{
+  "name": "CNCF Ambassador Program",
+  "text": "Community support, training, networking and event discounts.",
+  "site": "https://www.cncf.io/people/ambassadors/application-process/",
+  "group": "Ambassador",
+  "provider": "CNCF",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "closed",
+  "checked": "2026-12-30"
+}

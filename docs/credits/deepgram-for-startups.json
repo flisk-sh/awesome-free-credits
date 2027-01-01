@@ -1,0 +1,12 @@
+{
+  "name": "Deepgram for Startups",
+  "text": "Up to $100,000 in speech and voice API credits; direct applicants start at $1,000.",
+  "site": "https://deepgram.com/startup-program",
+  "group": "AI",
+  "provider": "Deepgram",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

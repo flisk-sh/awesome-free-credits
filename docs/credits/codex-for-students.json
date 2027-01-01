@@ -1,0 +1,15 @@
+{
+  "name": "Codex for Students",
+  "text": "$100 in ChatGPT credits for use in Codex, for university students in the US and Canada.",
+  "site": "https://developers.openai.com/community/students",
+  "group": "AI",
+  "provider": "OpenAI",
+  "amount": 100,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25",
+  "ai": [
+    "ChatGPT and OpenAI"
+  ]
+}

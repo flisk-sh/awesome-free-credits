@@ -1,0 +1,12 @@
+{
+  "name": "Stytch for Startups",
+  "text": "Unlimited usage of Stytch for authentication.",
+  "site": "https://stytch.com/migrate",
+  "group": "Perks",
+  "provider": "Stytch",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "GitHub Secure Open Source Fund",
+  "text": "$10,000 in funding and $10,000 in Azure credits, plus security education.",
+  "site": "https://github.com/open-source/github-secure-open-source-fund",
+  "group": "Open source",
+  "provider": "GitHub",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-31"
+}

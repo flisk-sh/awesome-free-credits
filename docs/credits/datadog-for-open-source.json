@@ -1,0 +1,12 @@
+{
+  "name": "Datadog for Open Source Projects",
+  "text": "No-cost Datadog observability and security for eligible projects.",
+  "site": "https://www.datadoghq.com/partner/open-source/",
+  "group": "Open source",
+  "provider": "Datadog",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

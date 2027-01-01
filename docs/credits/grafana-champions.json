@@ -1,0 +1,12 @@
+{
+  "name": "Grafana Champions",
+  "text": "Grafana event invitations, contribution spotlights and a private community.",
+  "site": "https://grafana.com/community/champions/",
+  "group": "Ambassador",
+  "provider": "Grafana Labs",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-30"
+}

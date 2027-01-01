@@ -1,0 +1,15 @@
+{
+  "name": "Claude for Startups",
+  "text": "Offers and credits worth up to $45,000 from companies that build with Claude. The current round is full.",
+  "site": "https://claude.com/programs/startups",
+  "group": "AI",
+  "provider": "Anthropic",
+  "amount": 45000,
+  "access": "direct",
+  "openSource": false,
+  "status": "closed",
+  "checked": "2026-12-30",
+  "ai": [
+    "Claude"
+  ]
+}

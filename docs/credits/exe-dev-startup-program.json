@@ -1,0 +1,12 @@
+{
+  "name": "exe.dev Startup Program",
+  "text": "Up to $10,000 in credits, valid for 12 months, on exe.dev VMs.",
+  "site": "https://exe.dev/startup",
+  "group": "Cloud",
+  "provider": "exe.dev",
+  "amount": 10000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

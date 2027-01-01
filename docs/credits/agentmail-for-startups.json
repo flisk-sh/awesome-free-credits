@@ -1,0 +1,12 @@
+{
+  "name": "AgentMail for Startups",
+  "text": "AgentMail Startup tier free for three months.",
+  "site": "https://agentmail.cc/startups",
+  "group": "Perks",
+  "provider": "AgentMail",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

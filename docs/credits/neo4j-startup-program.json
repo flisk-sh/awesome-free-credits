@@ -1,0 +1,12 @@
+{
+  "name": "Neo4j Startup Program",
+  "text": "Up to $20K in Neo4j Aura credits.",
+  "site": "https://neo4j.com/startup-program/",
+  "group": "Cloud",
+  "provider": "Neo4j",
+  "amount": 20000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

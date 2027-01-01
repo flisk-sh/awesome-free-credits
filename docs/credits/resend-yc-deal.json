@@ -1,0 +1,12 @@
+{
+  "name": "Resend YC Deal",
+  "text": "$25,000 in credits for the current YC batch for 12 months, or $15,000 for YC alumni.",
+  "site": "https://resend.com/yc",
+  "group": "AI",
+  "provider": "Resend",
+  "amount": 25000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Crusoe Intelligence Foundry Credit Program",
+  "text": "$10k in credits for Crusoe Managed Intelligence, with 1:1 work with the Crusoe team.",
+  "site": "https://www.crusoe.ai/startup-program/intelligence-foundry",
+  "group": "AI",
+  "provider": "Crusoe",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

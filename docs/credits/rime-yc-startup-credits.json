@@ -1,0 +1,12 @@
+{
+  "name": "Rime YC Startup Credits",
+  "text": "$5,000 in Rime text-to-speech API credits over the first year for eligible YC startups.",
+  "site": "https://www.rime.ai/resources/announcing-our-5k-credits-program-for-yc-startups",
+  "group": "AI",
+  "provider": "Rime",
+  "amount": 5000,
+  "access": "investor",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

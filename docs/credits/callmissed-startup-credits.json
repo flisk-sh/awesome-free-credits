@@ -1,0 +1,12 @@
+{
+  "name": "CallMissed Startup Credits",
+  "text": "$1,000 USD in API credits for qualifying startups.",
+  "site": "https://www.callmissed.com/solutions/startups",
+  "group": "AI",
+  "provider": "CallMissed",
+  "amount": 1000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

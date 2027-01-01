@@ -1,0 +1,12 @@
+{
+  "name": "Context.dev Ambassador Program",
+  "text": "100,000 Context.dev API credits every 30 days during a 90-day pilot.",
+  "site": "https://www.context.dev/ambassadors",
+  "group": "Ambassador",
+  "provider": "Context.dev",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-25"
+}

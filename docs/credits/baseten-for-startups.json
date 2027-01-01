@@ -1,0 +1,12 @@
+{
+  "name": "Baseten Startup Program",
+  "text": "Up to $25,000 for deployments or training plus $2,500 for Model APIs.",
+  "site": "https://www.baseten.co/talk-to-us/startup-program/",
+  "group": "Cloud",
+  "provider": "Baseten",
+  "amount": 25000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Pulumi for Startups",
+  "text": "Up to $10,000 in Pulumi credits, applied for up to 12 months, plus office hours and exclusive help.",
+  "site": "https://www.pulumi.com/pulumi-for-startups/",
+  "group": "Perks",
+  "provider": "Pulumi",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

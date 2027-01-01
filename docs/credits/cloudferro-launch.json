@@ -1,0 +1,12 @@
+{
+  "name": "CloudFerro Launch",
+  "text": "Up to EUR 100,000 in free cloud credits (used at standard Pay-Per-Use pricing), with support tailored to your use case.",
+  "site": "https://www.cloudferro.com/pricing/free-trial/",
+  "group": "Cloud",
+  "provider": "CloudFerro",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

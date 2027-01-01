@@ -1,0 +1,12 @@
+{
+  "name": "Vercel for Startups",
+  "text": "Up to $30,000 Flexible Commitment Amount on Vercel Enterprise for one year.",
+  "site": "https://vercel.com/startups/credits",
+  "group": "Cloud",
+  "provider": "Vercel",
+  "amount": 30000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

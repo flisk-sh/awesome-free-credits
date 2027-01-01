@@ -1,0 +1,12 @@
+{
+  "name": "Rails Cloud Startup Program",
+  "text": "Up to $10,000 in Rails Cloud credits, valid for 12 months from approval.",
+  "site": "https://pages.railscloud.co/startup",
+  "group": "Cloud",
+  "provider": "Rails Cloud",
+  "amount": 10000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

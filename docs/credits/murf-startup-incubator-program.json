@@ -1,0 +1,12 @@
+{
+  "name": "Murf Startup Incubator Program",
+  "text": "$1,500 in free Murf API credits for 3 months.",
+  "site": "https://murf.ai/startup-program",
+  "group": "AI",
+  "provider": "Murf",
+  "amount": 1500,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

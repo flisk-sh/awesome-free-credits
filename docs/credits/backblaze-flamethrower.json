@@ -1,0 +1,12 @@
+{
+  "name": "Backblaze Flamethrower",
+  "text": "Up to $100,000 in Backblaze B2 Cloud Storage credits for accepted startups with real storage needs.",
+  "site": "https://www.backblaze.com/flamethrower",
+  "group": "Cloud",
+  "provider": "Backblaze",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

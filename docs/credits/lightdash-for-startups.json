@@ -1,0 +1,12 @@
+{
+  "name": "Lightdash for Startups",
+  "text": "50% off Lightdash Cloud or Pro for 12 months.",
+  "site": "https://www.lightdash.com/startups",
+  "group": "Cloud",
+  "provider": "Lightdash",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

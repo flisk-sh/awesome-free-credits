@@ -1,0 +1,12 @@
+{
+  "name": "Exa for Open Source",
+  "text": "Up to $10,000 per month in Exa API credits; select projects can get cash sponsorship.",
+  "site": "https://exa.ai/oss",
+  "group": "Open source",
+  "provider": "Exa",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-25"
+}

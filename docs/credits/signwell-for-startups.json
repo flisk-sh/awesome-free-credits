@@ -1,0 +1,12 @@
+{
+  "name": "SignWell for Startups",
+  "text": "Up to $500 in eSignature API and SaaS credits.",
+  "site": "https://www.signwell.com/signwell-for-startups",
+  "group": "Perks",
+  "provider": "SignWell",
+  "amount": 500,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

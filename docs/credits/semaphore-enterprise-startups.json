@@ -1,0 +1,12 @@
+{
+  "name": "Free Self-Hosted Enterprise Edition for Startups",
+  "text": "Free Semaphore Enterprise license for a year for up to 50 users.",
+  "site": "https://semaphore.io/enterprise",
+  "group": "Perks",
+  "provider": "Semaphore",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

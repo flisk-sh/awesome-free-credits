@@ -1,0 +1,12 @@
+{
+  "name": "Databricks Startup Program on Neon",
+  "text": "Up to $200K in Neon and Databricks credits; $1,000 if self-funded.",
+  "site": "https://neon.com/startups",
+  "group": "Cloud",
+  "provider": "Neon",
+  "amount": 200000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

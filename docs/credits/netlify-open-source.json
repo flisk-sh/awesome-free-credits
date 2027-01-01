@@ -1,0 +1,12 @@
+{
+  "name": "Netlify Open Source Plan",
+  "text": "Free Netlify platform for qualifying open source projects: 10,000 credits per month, free production deploys.",
+  "site": "https://www.netlify.com/open-source/",
+  "group": "Perks",
+  "provider": "Netlify",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-07"
+}

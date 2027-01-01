@@ -1,0 +1,12 @@
+{
+  "name": "Coveralls for Open Source",
+  "text": "Free hosted test coverage reports for open-source repositories.",
+  "site": "https://coveralls.io/pricing",
+  "group": "Open source",
+  "provider": "Coveralls",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

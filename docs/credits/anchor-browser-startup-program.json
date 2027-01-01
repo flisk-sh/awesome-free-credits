@@ -1,0 +1,12 @@
+{
+  "name": "Anchor Browser Startup Program",
+  "text": "Up to $100,000 in credits, starting with up to $5,000 sized to your stage.",
+  "site": "https://anchorbrowser.io/startup-program",
+  "group": "AI",
+  "provider": "Anchor Browser",
+  "amount": 100000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "NAVER Cloud Greenhouse",
+  "text": "Up to KRW 100 million in NAVER Cloud credits over up to 2 years.",
+  "site": "https://www.ncloud.com/support/greenHouse",
+  "group": "Cloud",
+  "provider": "Naver Cloud",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

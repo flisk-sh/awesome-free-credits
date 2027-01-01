@@ -1,0 +1,12 @@
+{
+  "name": "SuprSend for Startups",
+  "text": "3 months free access to the platform after signup, then 50% off for another 3 months.",
+  "site": "https://www.suprsend.com/suprsend-for-startups",
+  "group": "Perks",
+  "provider": "SuprSend",
+  "amount": null,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Inference.net AI Compute Grants",
+  "text": "Free compute for open-source AI projects; amount not stated in the page body.",
+  "site": "https://inference.net/grants/",
+  "group": "AI",
+  "provider": "Inference.net",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-07"
+}

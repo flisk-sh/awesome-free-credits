@@ -1,0 +1,12 @@
+{
+  "name": "Mixpanel for Startups",
+  "text": "First year of the Mixpanel Startup Plan free, with 1 billion events.",
+  "site": "https://mixpanel.com/startups/",
+  "group": "Perks",
+  "provider": "Mixpanel",
+  "amount": 145000,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

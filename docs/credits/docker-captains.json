@@ -1,0 +1,12 @@
+{
+  "name": "Docker Captains",
+  "text": "Docker beta access, an education budget and a private community.",
+  "site": "https://www.docker.com/community/captains/",
+  "group": "Ambassador",
+  "provider": "Docker",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-30"
+}

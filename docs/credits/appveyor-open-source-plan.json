@@ -1,0 +1,12 @@
+{
+  "name": "AppVeyor Open-source Plan",
+  "text": "Free hosted CI/CD for unlimited public projects.",
+  "site": "https://www.appveyor.com/pricing/",
+  "group": "Open source",
+  "provider": "AppVeyor",
+  "amount": null,
+  "access": "direct",
+  "openSource": true,
+  "status": "open",
+  "checked": "2026-12-30"
+}

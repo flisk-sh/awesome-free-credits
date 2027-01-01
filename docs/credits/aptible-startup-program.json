@@ -1,0 +1,12 @@
+{
+  "name": "Aptible Startup Program",
+  "text": "6 months of credits covering half of Aptible base fees, plus a $100 LLM token balance.",
+  "site": "https://www.aptible.com/startup",
+  "group": "Cloud",
+  "provider": "Aptible",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

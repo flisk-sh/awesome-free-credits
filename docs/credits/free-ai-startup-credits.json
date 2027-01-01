@@ -1,0 +1,12 @@
+{
+  "name": "Free.ai Startup Credits",
+  "text": "A grant of 15,000,000 free AI tokens plus Pro-tier API access (100,000 requests per month).",
+  "site": "https://free.ai/startup/",
+  "group": "AI",
+  "provider": "Free.ai",
+  "amount": null,
+  "access": "direct",
+  "openSource": false,
+  "status": "unclear",
+  "checked": "2026-12-07"
+}

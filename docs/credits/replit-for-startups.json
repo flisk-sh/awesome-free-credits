@@ -1,0 +1,12 @@
+{
+  "name": "Replit for Startups",
+  "text": "Up to $25,000 in Replit credits for startups backed by a Select Partner fund or accelerator: $25,000 in credits with.",
+  "site": "https://replit.com/startups",
+  "group": "Perks",
+  "provider": "Replit",
+  "amount": 25000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}

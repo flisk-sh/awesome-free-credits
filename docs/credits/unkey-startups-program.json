@@ -1,0 +1,12 @@
+{
+  "name": "Unkey Startups Program",
+  "text": "$1,000 in Unkey credits every month for 12 months.",
+  "site": "https://www.unkey.com/startups",
+  "group": "Perks",
+  "provider": "Unkey",
+  "amount": 12000,
+  "access": "investor",
+  "openSource": false,
+  "status": "open",
+  "checked": "2026-12-07"
+}
