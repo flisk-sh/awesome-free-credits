@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   deploy:
-    uses: flisk-sh/.github/.github/workflows/deploy-worker.yml@e8c842d443093b2b15158897ede5cf780af74c94 # main
+    uses: flisk-sh/.github/.github/workflows/deploy-worker.yml@22d2c9e6703a2aed43d63ce27012e19ae359e4f1 # main
     with:
       url: https://credits.flisk.si
       checks: |
